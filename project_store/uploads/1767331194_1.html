@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Project Details</title>
+    <link rel="stylesheet" href="new page/css/buying page.css">
+</head>
+<body>
+
+<header>
+    <h1>Project Details</h1>
+</header>
+
+
+<section class="details">
+    <div class="details-card">
+        <h2>Online Voting System</h2>
+
+        <p class="description">
+            Secure web-based voting system using authentication and database.
+        </p>
+
+        <ul>
+            <li>Frontend: HTML, CSS, JavaScript</li>
+            <li>Backend: PHP / Java</li>
+            <li>Database: MySQL</li>
+            <li>Includes: Source Code, PPT, Report</li>
+        </ul>
+
+        <p class="price">Price: ₹1,500</p>
+<a href="payment.php?id=<?php echo $project['id']; ?>">
+    <button>Proceed to Payment</button>
+</a>
+
+<br><br>
+<a href="project_page.php">
+    <button>Back to list</button>
+</a>
+
+    </div>
+</section>
+<br><br>
+<br>
+<br>
+<footer>
+    <p>© 2025 Student Project Store</p>
+</footer>
+
+
+<script>
+function payNow(name, price) {
+    sessionStorage.setItem("pname", name);
+    sessionStorage.setItem("pprice", price);
+    window.location.href = "payment.php";
+}
+</script>
+
+</body>
+</html>

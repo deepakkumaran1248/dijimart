@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="new page/css/login.css">
+</head>
+
+<body
+  style="
+    background-image:
+      linear-gradient(rgba(37, 158, 244, 0.912), rgba(171, 96, 221, 0.55)),
+      url('image/5.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: relative;
+  "
+>
+  <!-- Register Button -->
+  <a href="register.html" class="register-btn">Register</a>
+
+  <div class="login-container">
+    <center>
+      <h1>LOGIN</h1>
+
+      <form action="login_process.php" method="post">
+    <div class="input-group">
+        <label>Email</label>
+        <input type="email" name="email" required>
+    </div>
+
+    <div class="input-group">
+        <label>Password</label>
+        <input type="password" name="password" required>
+    </div>
+
+    <button type="submit">Login</button>
+</form>
+
+    </center>
+
+    <p id="error-message"></p>
+  </div>
+
+
+</body>
+</html>

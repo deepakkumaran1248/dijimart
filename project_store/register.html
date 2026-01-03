@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="new page/css/reg.css">
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            background-image: linear-gradient(rgba(37, 158, 244, 0.912), rgba(171, 96, 221, 0.55)), url('image/5.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            width: 300px;
+            text-align: center;
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #0b43ad;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #174fc2;
+        }
+        .navbar {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            background-color: #0b43ad;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+        .navbar a:hover {
+            background-color: #174fc2;
+        }
+        #success-message {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <a href="login.html">Login</a>
+</div>
+
+<div class="container">
+    <h2>Register</h2>
+    <form action="register_process.php" method="post">
+    <input type="text" name="fullname" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <input type="password" name="confirmPassword" placeholder="Confirm Password" required>
+    <button type="submit">Register</button>
+</form>
+
+    <p id="success-message"></p>
+    
+</div>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+}
+
+/* Header */
+header {
+    background-color: #1e88e5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Details Section */
+.details {
+    display: flex;
+    justify-content: center;
+    margin: 40px 10px;
+}
+
+.details-card {
+    background-color: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.details-card h2 {
+    color: #1e88e5;
+    margin-bottom: 15px;
+}
+
+.description {
+    margin-bottom: 15px;
+    color: #444;
+    line-height: 1.6;
+}
+
+.details-card ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.details-card li {
+    margin-bottom: 8px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.details-card button {
+    width: 100%;
+    padding: 12px;
+    background-color: #1e88e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.details-card button:hover {
+    background-color: #1565c0;
+}
+
+.back-btn {
+    margin-top: 12px;
+    background-color: #777;
+}
+
+.back-btn:hover {
+    background-color: #555;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}

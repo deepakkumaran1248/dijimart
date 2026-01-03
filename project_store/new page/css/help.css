@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+}
+
+/* Header */
+header {
+    background-color: #0b43ad;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.back-btn {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Help Section */
+.help-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.help-container h1 {
+    text-align: center;
+    color: #0b43ad;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.help-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.help-box h3 {
+    margin-bottom: 8px;
+    color: #0b43ad;
+}
+
+.contact {
+    text-align: center;
+    background: #e8edff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+/* Footer */
+footer {
+    background-color: #0b43ad;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+.h7{
+    position: sticky;
+    top: 0;
+}
